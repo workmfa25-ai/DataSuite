@@ -1,13 +1,31 @@
 # Python
 __pycache__/
 *.py[cod]
+*.pyc
 .venv/
+backend/.venv/
+backend/__pycache__/
 
 # Node
 node_modules/
+frontend/node_modules/
 
 # Environment
 .env
+backend/.env
+
+# Data files
+trimmed_ais.csv
+ships.csv
+ships_600rows.csv
+*.csv
 
 # VS Code
 .vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
