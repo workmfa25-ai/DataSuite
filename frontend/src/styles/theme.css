@@ -1,0 +1,39 @@
+.theme-light {
+  background-color: #f3f4f6;
+  color: #1a202c;
+}
+
+.theme-dark {
+  background-color: #18181b;
+  color: #f3f4f6;
+}
+
+.theme-dark .bg-white {
+  background-color: #232326 !important;
+  color: #f3f4f6 !important;
+}
+
+.theme-dark .text-gray-800,
+.theme-dark .text-gray-700 {
+  color: #f3f4f6 !important;
+}
+
+.theme-dark .text-blue-600 {
+  color: #60a5fa !important;
+}
+
+.theme-dark .text-green-600 {
+  color: #34d399 !important;
+}
+
+.theme-dark .text-red-600 {
+  color: #f87171 !important;
+}
+
+.theme-dark .text-purple-600 {
+  color: #a78bfa !important;
+}
+
+.theme-dark .text-orange-600 {
+  color: #fb923c !important;
+}

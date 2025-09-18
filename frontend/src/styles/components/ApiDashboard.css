@@ -1,0 +1,362 @@
+/* ApiDashboard Component Styles */
+
+.dashboard-container {
+  background-color: #ffffff; /* Light background */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+  color: #1f2937; /* Dark text color */
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e40af; /* Darker blue for title */
+}
+
+.refresh-button {
+  background-color: #3b82f6; /* Blue button */
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.refresh-button:hover {
+  background-color: #2563eb; /* Darker blue on hover */
+}
+
+.loading-skeleton {
+  background-color: #f3f4f6; /* Light background */
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  padding: 1.5rem;
+}
+
+.loading-skeleton-inner {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.loading-skeleton-title {
+  height: 1rem;
+  background-color: #d1d5db; /* Lighter gray for skeleton */
+  border-radius: 0.25rem;
+  width: 25%;
+  margin-bottom: 1rem;
+}
+
+.loading-skeleton-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.loading-skeleton-line {
+  height: 0.75rem;
+  background-color: #d1d5db; /* Lighter gray for skeleton */
+  border-radius: 0.25rem;
+}
+
+.loading-skeleton-line-short {
+  height: 0.75rem;
+  background-color: #d1d5db; /* Lighter gray for skeleton */
+  border-radius: 0.25rem;
+  width: 83.33%;
+}
+
+.loading-skeleton-line-shorter {
+  height: 0.75rem;
+  background-color: #d1d5db; /* Lighter gray for skeleton */
+  border-radius: 0.25rem;
+  width: 66.67%;
+}
+
+.error-alert {
+  background-color: #fee2e2; /* Lighter red background */
+  border: 1px solid #ef4444; /* Lighter red border */
+  color: #991b1b; /* Darker red text */
+  padding: 0.75rem 1rem;
+  border-radius: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-card-blue {
+  background-color: #eff6ff; /* Very light blue */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.stat-card-green {
+  background-color: #eff6ff; /* Very light blue */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.stat-card-red {
+  background-color: #eff6ff; /* Very light blue */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.stat-card-purple {
+  background-color: #eff6ff; /* Very light blue */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.stat-card-orange {
+  background-color: #eff6ff; /* Very light blue */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.stat-title-blue {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #2563eb; /* Darker blue */
+  margin-bottom: 0.25rem;
+}
+
+.stat-title-green {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #16a34a; /* Darker green */
+  margin-bottom: 0.25rem;
+}
+
+.stat-title-red {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #dc2626; /* Darker red */
+  margin-bottom: 0.25rem;
+}
+
+.stat-title-purple {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #7c3aed; /* Darker purple */
+  margin-bottom: 0.25rem;
+}
+
+.stat-title-orange {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #ea580c; /* Darker orange */
+  margin-bottom: 0.25rem;
+}
+
+.stat-value-blue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1e40af; /* Darker blue */
+}
+
+.stat-subtitle-blue {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #2563eb; /* Darker blue */
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.stat-value-green {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #16a34a; /* Darker green */
+}
+
+.stat-subtitle-green {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #16a34a; /* Darker green */
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.stat-value-red {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #dc2626; /* Darker red */
+}
+
+.stat-subtitle-red {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #ef4444; /* Lighter red */
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.stat-value-purple {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #9333ea; /* Darker purple */
+}
+
+.stat-subtitle-purple {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #a855f7; /* Lighter purple */
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.stat-value-orange {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ea580c; /* Darker orange */
+}
+
+.stat-subtitle-orange {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #f97316; /* Lighter orange */
+  margin-top: 0.25rem;
+  opacity: 0.8;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+@media (min-width: 1024px) {
+  .charts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.chart-container {
+  background-color: #ffffff; /* Light background for charts */
+  padding: 1rem;
+  border-radius: 0.5rem;
+  color: #1f2937; /* Dark text */
+}
+
+.chart-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1e40af; /* Dark blue for chart titles */
+  margin-bottom: 0.75rem;
+}
+
+.chart-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.chart-section {
+  border: 1px solid #d1d5db; /* Lighter border */
+  border-radius: 0.375rem;
+  padding: 1rem;
+  background-color: #f9fafb; /* Light background for chart section */
+}
+
+.chart-section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e40af; /* Dark blue for chart section titles */
+  margin-bottom: 0.75rem;
+}
+
+.chart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.chart-item:last-child {
+  margin-bottom: 0;
+}
+
+.chart-item-label {
+  font-size: 0.875rem;
+  color: #4b5563; /* Darker gray */
+}
+
+.chart-item-value {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #1f2937; /* Dark text */
+}
+
+.chart-month {
+  font-size: 0.75rem;
+  color: #4b5563; /* Darker gray */
+}
+
+.chart-commercial {
+  font-size: 0.875rem;
+  color: #16a34a; /* Dark green */
+}
+
+.chart-non-commercial {
+  font-size: 0.875rem;
+  color: #2563eb; /* Dark blue */
+}
+
+.chart-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.chart-ratio-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.last-updated {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  color: #4b5563; /* Darker gray */
+  text-align: center;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
